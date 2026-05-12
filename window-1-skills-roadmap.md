@@ -2,8 +2,6 @@
 
 Source vault: `Lakshay-context`
 
-Window: 2026-05-04 to 2026-07-26
-
 ## North Star
 
 Use the first three-month window to turn skill learning into visible product momentum. The learning sequence is product-led:
@@ -68,22 +66,22 @@ Skills and subtopics:
 - Testing and workflow: Cypress, Jest, Playwright, E2E, Postman, Swagger UI, OpenAPI, Puppeteer, pytest, AB testing, Stoplight, ESLint, Prettier, Husky, Makefile, Justfile, npm scripts, Taskfile, Git, GitHub CLI, CodeRabbit, tmux, Vim, Neovim, iTerm2, Hyper, brew, SSH keys.
 - Final integration: full-stack integration, design review, frontend architecture, backend API, auth, testing, deployment notes, technical risk review.
 
-## Weekly Outputs
+## Product Outputs
 
-| Week | Output |
+| Output | What it proves |
 | --- | --- |
-| 01 | Resume and portfolio generator MVP |
-| 02 | Quotation and document generator MVP |
-| 03 | Shopify website builder MVP |
-| 04 | WordPress website/plugin builder MVP |
-| 05 | Improved UI, onboarding, responsive states, export states |
-| 06 | Auth-ready and persistence-ready architecture |
-| 07 | Feedback log, analytics/event plan, product positioning |
-| 08 | Strongest product signal decision |
-| 09 | Chatbot dashboard and conversation tracking demo |
-| 10 | Chatbot SDK/API and integration demo |
-| 11 | Workflow, trigger, and A/B testing demo |
-| 12 | Polished chatbot launch demo and Window 1 review |
+| Resume and portfolio generator MVP | Design foundations, form flow, preview/export UX |
+| Quotation and document generator MVP | Document templates, structured inputs, business-use generation |
+| Shopify website builder MVP | Ecommerce sections, generated copy, theme/layout choices |
+| WordPress website/plugin builder MVP | Website structure, plugin scaffold ideas, setup instructions |
+| Improved shared MVP suite | UI polish, onboarding, responsive states, export states |
+| Auth-ready and persistence-ready architecture | Saved projects, generation history, data model thinking |
+| Feedback log and analytics/event plan | Product positioning and market-signal tracking |
+| Strongest product signal decision | Prioritization by evidence instead of excitement |
+| Chatbot dashboard and conversation tracking demo | Accounts, channels, conversations, messages, events |
+| Chatbot SDK/API and integration demo | Event ingestion, dashboard updates, automation hooks |
+| Workflow, trigger, and A/B testing demo | Automation branches, variants, metrics |
+| Polished chatbot launch demo and review | Full-stack integration, product direction, next focus |
 
 ## Daily Minimum
 

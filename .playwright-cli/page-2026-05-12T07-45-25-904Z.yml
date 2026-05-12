@@ -1,0 +1,115 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - navigation [ref=e5]:
+        - generic [ref=e6]:
+          - img [ref=e7]
+          - text: Learning Category Map
+        - generic [ref=e10]: 8 pages of topics
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]:
+            - img [ref=e14]
+            - text: Categorized learning roadmap
+          - generic [ref=e17]:
+            - heading "Topics and subtopics to learn" [level=1] [ref=e18]
+            - paragraph [ref=e19]: A visual catalog of the skills from the vault, organized into focused pages. Use the pagination to move category by category.
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - button "Previous category" [ref=e22]:
+              - img [ref=e23]
+            - generic [ref=e25]:
+              - paragraph [ref=e26]: Page
+              - paragraph [ref=e27]: 1 / 8
+            - button "Next category" [ref=e28]:
+              - img [ref=e29]
+          - generic [ref=e31]:
+            - button "Open Overview" [ref=e32]: "1"
+            - button "Open Design, UI Systems + Motion" [ref=e33]: "2"
+            - button "Open AI-Assisted Builder Products" [ref=e34]: "3"
+            - button "Open Frontend, JavaScript + React" [ref=e35]: "4"
+            - button "Open Backend, APIs + Data" [ref=e36]: "5"
+            - button "Open Chatbot Automation, Auth + Payments" [ref=e37]: "6"
+            - button "Open Mobile, Desktop + Integrations" [ref=e38]: "7"
+            - button "Open Testing, Tooling + Dev Workflow" [ref=e39]: "8"
+    - generic [ref=e41]:
+      - complementary [ref=e42]:
+        - paragraph [ref=e43]: Categories
+        - generic [ref=e44]:
+          - button "Overview" [ref=e45]:
+            - img [ref=e46]
+            - generic [ref=e50]: Overview
+          - button "Design, UI Systems + Motion" [ref=e51]:
+            - img [ref=e52]
+            - generic [ref=e58]: Design, UI Systems + Motion
+          - button "AI-Assisted Builder Products" [ref=e59]:
+            - img [ref=e60]
+            - generic [ref=e63]: AI-Assisted Builder Products
+          - button "Frontend, JavaScript + React" [ref=e64]:
+            - img [ref=e65]
+            - generic [ref=e69]: Frontend, JavaScript + React
+          - button "Backend, APIs + Data" [ref=e70]:
+            - img [ref=e71]
+            - generic [ref=e74]: Backend, APIs + Data
+          - button "Chatbot Automation, Auth + Payments" [ref=e75]:
+            - img [ref=e76]
+            - generic [ref=e79]: Chatbot Automation, Auth + Payments
+          - button "Mobile, Desktop + Integrations" [ref=e80]:
+            - img [ref=e81]
+            - generic [ref=e84]: Mobile, Desktop + Integrations
+          - button "Testing, Tooling + Dev Workflow" [ref=e85]:
+            - img [ref=e86]
+            - generic [ref=e89]: Testing, Tooling + Dev Workflow
+      - generic [ref=e90]:
+        - article [ref=e91]:
+          - generic [ref=e92]:
+            - generic [ref=e93]:
+              - img [ref=e95]
+              - generic [ref=e99]:
+                - paragraph [ref=e100]: Learning catalog
+                - heading "Overview" [level=2] [ref=e101]
+                - paragraph [ref=e102]: A clean index of everything to learn, grouped by category instead of dates.
+            - generic [ref=e103]: 17 topics
+        - generic [ref=e104]:
+          - article [ref=e105]:
+            - generic [ref=e106]:
+              - img [ref=e107]
+              - heading "Main learning lanes" [level=3] [ref=e110]
+            - generic [ref=e111]:
+              - generic [ref=e112]: Design, UI systems, Figma, visual taste, motion, and 3D awareness
+              - generic [ref=e113]: AI-assisted product builders and generator MVP patterns
+              - generic [ref=e114]: Frontend foundations, React architecture, Next.js, and modern build tools
+              - generic [ref=e115]: Backend APIs, HTTP fundamentals, Node.js, validation, files, and jobs
+              - generic [ref=e116]: Data models, saved projects, analytics events, and product signal tracking
+              - generic [ref=e117]: Chatbot automation, auth, messaging, payments, workflows, and A/B testing
+              - generic [ref=e118]: Mobile, desktop, channel integrations, testing, and developer workflow
+          - article [ref=e119]:
+            - generic [ref=e120]:
+              - img [ref=e121]
+              - heading "Product artifacts to build from these skills" [level=3] [ref=e124]
+            - generic [ref=e125]:
+              - generic [ref=e126]: Resume and portfolio generator
+              - generic [ref=e127]: Quotation, proposal, invoice, and document generator
+              - generic [ref=e128]: Shopify-style website builder
+              - generic [ref=e129]: WordPress website and plugin scaffold builder
+              - generic [ref=e130]: Improved shared MVP suite with onboarding, exports, and saved projects
+              - generic [ref=e131]: Chatbot automation dashboard, SDK/API, workflows, and launch demo
+          - article [ref=e132]:
+            - generic [ref=e133]:
+              - img [ref=e134]
+              - heading "How to use the pages" [level=3] [ref=e137]
+            - generic [ref=e138]:
+              - generic [ref=e139]: Open one category at a time
+              - generic [ref=e140]: Learn the listed topics only deeply enough to support the current build
+              - generic [ref=e141]: "Turn each category into one visible artifact: demo, note, checklist, schema, or test path"
+              - generic [ref=e142]: Use the page counter below as pagination through the learning map
+        - generic [ref=e143]:
+          - button "Previous" [ref=e144]:
+            - img [ref=e145]
+            - text: Previous
+          - generic [ref=e147]: "1 of 8: Overview"
+          - button "Next" [ref=e148]:
+            - text: Next
+            - img [ref=e149]
+  - button "Open Next.js Dev Tools" [ref=e156] [cursor=pointer]:
+    - img [ref=e157]
